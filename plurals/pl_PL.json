@@ -1,0 +1,18 @@
+{
+    "num_jobs_plurals_one": {
+        "value": "{numerus} zadanie w toku",
+        "_description": "Dummy string to trigger pluralization"
+    },
+    "num_jobs_plurals_few": {
+        "value": "{numerus} zadania w toku",
+        "_description": "Dummy string to trigger pluralization"
+    },
+    "num_jobs_plurals_many": {
+        "value": "{numerus} zadań w toku",
+        "_description": "Dummy string to trigger pluralization"
+    },
+    "back": {
+        "value": "Wstecz",
+        "_description": "Button to go back to the previous page"
+    }
+}

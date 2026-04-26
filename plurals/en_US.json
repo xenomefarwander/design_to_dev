@@ -1,0 +1,14 @@
+{
+    "num_jobs_plurals_one": {
+        "value": "{numerus} job(s) in progress",
+        "_description": "Dummy string to trigger pluralization"
+    },
+    "num_jobs_plurals_other": {
+        "value": "{numerus} job(s) in progress",
+        "_description": "Dummy string to trigger pluralization"
+    },
+    "back": {
+        "value": "Back",
+        "_description": "Button to go back to the previous page"
+    }
+}

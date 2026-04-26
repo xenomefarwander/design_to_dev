@@ -1,0 +1,54 @@
+[
+  {
+    "id": "num_jobs_plurals",
+    "status": "FINAL",
+    "notes": "Dummy string to trigger pluralization",
+    "tags": [],
+    "assignee": null,
+    "integrated": false,
+    "variantId": null,
+    "pluralForm": null,
+    "text": "{numerus} job(s) in progress",
+    "variableIds": ["numerus"],
+    "projectId": "plurals_test"
+  },
+  {    
+    "id": "num_jobs_plurals_one",
+    "status": "FINAL",
+    "notes": "",
+    "tags": ["PLURAL"],
+    "assignee": null,
+    "integrated": false,
+    "variantId": null,
+    "pluralForm": "one",
+    "text": "{numerus} job in progress",
+    "variableIds": ["numerus"],
+    "projectId": "plurals_test"
+  },
+  {
+    "id": "num_jobs_plurals_other",
+    "status": "FINAL",
+    "notes": "",
+    "tags": ["PLURAL"],
+    "assignee": null,
+    "integrated": false,
+    "variantId": null,
+    "pluralForm": "other",
+    "text": "{numerus} jobs in progress",
+    "variableIds": ["numerus"],
+    "projectId": "plurals_test"
+  },
+  {
+    "id": "back",
+    "status": "FINAL",
+    "notes": "Button to go back to the previous page",
+    "tags": [],
+    "assignee": null,
+    "integrated": false,
+    "variantId": null,
+    "pluralForm": "other",
+    "text": "Back",
+    "variableIds": [],
+    "projectId": "plurals_test"
+  }
+]
