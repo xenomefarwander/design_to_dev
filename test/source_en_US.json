@@ -46,7 +46,7 @@
     "assignee": null,
     "integrated": false,
     "variantId": null,
-    "pluralForm": "other",
+    "pluralForm": null,
     "text": "Back",
     "variableIds": [],
     "projectId": "plurals_test"
